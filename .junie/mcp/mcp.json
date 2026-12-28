@@ -1,0 +1,11 @@
+{
+    "mcpServers": {
+        "laravel-boost": {
+            "command": "/home/squidward/.config/herd-lite/bin/php",
+            "args": [
+                "/home/squidward/Desktop/laravel/tarikh-app/artisan",
+                "boost:mcp"
+            ]
+        }
+    }
+}
